@@ -1,7 +1,7 @@
 # Funnel Studio | E-commerce Conversion Funnel Analysis
 
 ## Overview
-Which step loses the most shoppers, and does checkout completion differ by device? This project analyzes 2,400 simulated shopping sessions using a sequential five-stage funnel.
+Funnel Studio tracks the shopping journey from website visit to purchase. The analysis uses 2,400 simulated sessions to identify the largest drop-off and compare checkout completion across devices.
 
 ## Features
 - Responsive dashboard with device and acquisition-channel filters, four KPIs and stage conversion bars.
