@@ -1,0 +1,2 @@
+SELECT COUNT(*) AS sessions,SUM(product) AS product_views,SUM(cart) AS carts,SUM(checkout) AS checkouts,SUM(purchase) AS purchases,ROUND(100.0*SUM(purchase)/COUNT(*),2) AS conversion_pct FROM sessions;
+SELECT device,channel,COUNT(*) AS sessions,SUM(purchase) AS purchases,ROUND(100.0*SUM(purchase)/COUNT(*),2) AS conversion_pct,ROUND(100.0*SUM(purchase)/NULLIF(SUM(checkout),0),2) AS checkout_completion_pct FROM sessions GROUP BY device,channel;

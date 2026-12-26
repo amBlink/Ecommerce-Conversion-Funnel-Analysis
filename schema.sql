@@ -1,0 +1,1 @@
+CREATE TABLE sessions(session_id INTEGER PRIMARY KEY,device TEXT NOT NULL,channel TEXT NOT NULL,visit INTEGER CHECK(visit=1),product INTEGER CHECK(product IN (0,1)),cart INTEGER CHECK(cart IN (0,1)),checkout INTEGER CHECK(checkout IN (0,1)),purchase INTEGER CHECK(purchase IN (0,1)),CHECK(visit>=product AND product>=cart AND cart>=checkout AND checkout>=purchase));
